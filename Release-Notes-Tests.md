@@ -1,6 +1,8 @@
 ## Changes
 
 * other
+  * Release notes update from https://travis-ci.org/sympy/sympy-bot/builds/650669298 ([#14942](https://github.com/sympy/sympy/pull/14942) by [@asmeurer](https://github.com/asmeurer))
+
   * Release notes update from https://travis-ci.org/sympy/sympy-bot/builds/650668393 ([#14942](https://github.com/sympy/sympy/pull/14942) by [@asmeurer](https://github.com/asmeurer))
 
   * Release notes update from https://travis-ci.org/sympy/sympy-bot/builds/650658674 ([#14942](https://github.com/sympy/sympy/pull/14942) by [@asmeurer](https://github.com/asmeurer))
